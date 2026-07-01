@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEAM MX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <img src="assets/logo.png" class="logo" alt="TEAM MX">
+  <h2>TEAM MX</h2>
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Team</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>PLAY FEARLESS</h1>
+  <p>Dominate Every Match.</p>
+
+  <button>JOIN TEAM</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
